@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8f8f7;
+  --foreground: #18181b;
+  --sidebar-bg: #fcfcfb;
+  --card-bg: #ffffff;
+  --muted: #71717a;
+  --border-soft: #ececec;
+  --orange-main: #f28a22;
+  --orange-soft: #fff1e6;
+  --green-main: #22c55e;
+  --green-hover: #16a34a;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+body {
+  font-family: var(--font-plus-jakarta-sans), sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
